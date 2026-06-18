@@ -1,0 +1,25 @@
+# === Secrets ===
+.env
+.env.*
+!.env.example
+
+# === Generated output (7GB+) ===
+output_shorts/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# === ML models ===
+models/*.task
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
